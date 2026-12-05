@@ -1,0 +1,67 @@
+{
+ "drawing": "Products/OTHER SOLUTIONS/RA24/19xx - RA24 - Manual.pdf",
+ "page": 2,
+ "version": 1,
+ "trace": "_traces/6e725d22d747c0b8-p2.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1550, 2000],
+  "mm": [334.6, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "2", "pages": "10"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [6.5, 0.2, 333.5, 430.1],
+ "outlines": {
+  "line": {"rings": 25, "straight": {"n": 587, "mm": 1196.4}, "curved": {"n": 74, "mm": 101.4}},
+  "text": {"rings": 1384, "straight": {"n": 11745, "mm": 13491.6}, "curved": {"n": 3098, "mm": 4786.4}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 38,
+  "lines": [
+   {"mm": [150.3, 351.1, 184.2, 363.0], "text": "RA24"},
+   {"mm": [116.6, 335.7, 218.1, 349.2], "text": "AUDIO SWITCHER"},
+   {"mm": [54.2, 318.2, 280.9, 328.6], "text": "Just one of many products in our SELECT SERIES Iine of high quality, and high"},
+   {"mm": [54.0, 311.8, 154.2, 321.6], "text": "performance broadcast products"},
+   {"mm": [54.4, 289.3, 280.0, 298.0], "text": "RA24 is 12 input; 2 output Audio switcher: This unit features clickless audio"},
+   {"mm": [54.0, 281.7, 162.6, 289.9], "text": "switching; and a R5422/485 data port_"},
+   {"mm": [54.4, 267.3, 109.2, 275.4], "text": "RAV24 Installation"},
+   {"mm": [54.4, 251.5, 212.2, 259.7], "text": "Audio connections are made to the rear panel of the RA24_"},
+   {"mm": [54.0, 236.4, 279.2, 244.8], "text": "Stereo audio input sources to the switcher are connected via 12 stereo paired,"},
+   {"mm": [53.8, 228.6, 161.9, 237.3], "text": "pluggable_ screw terminal connectors;"},
+   {"mm": [165.8, 228.0, 280.2, 236.9], "text": "A stereo output pair on pluggable screw"},
+   {"mm": [54.0, 221.3, 171.2, 229.9], "text": "terminals is pravided for switchers and2_"},
+   {"mm": [59.4, 206.2, 279.6, 214.3], "text": "serial control port for the switcher (R5422/485) is provided on a 9 pin D-sub\""},
+   {"mm": [54.0, 199.7, 83.6, 206.2], "text": "connector_"},
+   {"mm": [85.3, 198.2, 250.0, 207.1], "text": "Further explanation ofthe RS422/485 interface is provided."},
+   {"mm": [54.0, 184.6, 92.8, 191.6], "text": "Connection to"},
+   {"mm": [97.2, 183.5, 165.2, 191.7], "text": "1SV primary power is via"},
+   {"mm": [163.9, 182.7, 220.6, 191.9], "text": "the integral AC cord,"},
+   {"mm": [54.0, 168.0, 128.5, 176.8], "text": "RA24 Operating Controls"},
+   {"mm": [54.0, 154.4, 82.7, 161.3], "text": "SWR OUT"},
+   {"mm": [54.0, 138.2, 279.6, 146.3], "text": "Making a SWR OUT selection will cause the SOURCE SELECT buttons to indicate the"},
+   {"mm": [53.5, 131.3, 203.2, 138.2], "text": "status and sources gelected forthat switcher selection"},
+   {"mm": [53.1, 115.7, 100.4, 124.1], "text": "SOURCE SELECT"},
+   {"mm": [54.0, 99.5, 280.0, 107.9], "text": "Twelve illuminating pushbutton switches allow the operator to route the audio input"},
+   {"mm": [53.1, 92.4, 280.0, 101.0], "text": "signals to the appropriate switcher outputs; Source selection occurs only when the"},
+   {"mm": [170.1, 85.3, 280.2, 92.9], "text": "Tallies in the souRCE SELECT buttons"},
+   {"mm": [53.5, 84.4, 165.6, 92.8], "text": "SOURCE SELECT buttons are operated."},
+   {"mm": [53.5, 78.2, 131.7, 85.1], "text": "indicate the source selected,"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 335 × 432 mm, 1550 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 6–334 mm across, 0–430 mm up",
+  "- **Outlines:** line 25 rings, 587 straight (1,196 mm) / 74 curved (101 mm); text 1,384 rings, 11,745 straight (13,492 mm) / 3,098 curved (4,786 mm)",
+  "- **Words (OCR):** 38 in 28 lines: RA24 · AUDIO SWITCHER · Just one of many products in our SELECT SERIES Iine of high quality, and high · performance broadcast products · RA24 is 12 input; 2 output Audio switcher: This unit features clickless audio · switching; and a R5422/485 data port_ · RAV24 Installation · Audio connections are "
+ ]
+}

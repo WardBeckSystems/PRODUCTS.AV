@@ -1,0 +1,51 @@
+{
+ "drawing": "Products/OTHER SOLUTIONS/RA24/19xx - RA24 - Manual.pdf",
+ "page": 7,
+ "version": 1,
+ "trace": "_traces/6e725d22d747c0b8-p7.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1550, 2000],
+  "mm": [334.6, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "7", "pages": "10"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [8.0, 0.2, 333.1, 429.0],
+ "outlines": {
+  "line": {"rings": 181, "straight": {"n": 3409, "mm": 7972.1}, "curved": {"n": 615, "mm": 827.2}},
+  "text": {"rings": 66, "straight": {"n": 622, "mm": 712.7}, "curved": {"n": 167, "mm": 239.9}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [246.8, 308.5, 257.1, 406.1], "w": 10.4, "h": 97.6, "from": "ring"},
+  {"mm": [257.4, 308.3, 270.5, 406.1], "w": 13.2, "h": 97.8, "from": "ring", "words": ["21"]},
+  {"mm": [270.7, 308.1, 278.5, 405.9], "w": 7.8, "h": 97.7, "from": "ring"},
+  {"mm": [163.4, 271.6, 173.6, 292.3], "w": 10.1, "h": 20.7, "from": "ring"},
+  {"mm": [155.7, 271.6, 157.8, 278.9], "w": 2.2, "h": 7.3, "from": "ring"},
+  {"mm": [131.3, 101.3, 141.4, 108.8], "w": 10.1, "h": 7.6, "from": "ring"},
+  {"mm": [118.3, 101.1, 125.4, 108.6], "w": 7.1, "h": 7.5, "from": "ring"}
+ ],
+ "text": {
+  "words": 3,
+  "lines": [
+   {"mm": [260.4, 311.1, 278.7, 338.0], "text": "21"},
+   {"mm": [131.7, 281.1, 138.2, 283.3], "text": "GND"},
+   {"mm": [200.4, 209.0, 206.8, 219.3], "text": "54"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 335 × 432 mm, 1550 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 8–333 mm across, 0–429 mm up",
+  "- **Outlines:** line 181 rings, 3,409 straight (7,972 mm) / 615 curved (827 mm); text 66 rings, 622 straight (713 mm) / 167 curved (240 mm)",
+  "- **Closed boxes:** 7; named: 21",
+  "- **Words (OCR):** 3 in 3 lines: 21 · GND · 54"
+ ]
+}
