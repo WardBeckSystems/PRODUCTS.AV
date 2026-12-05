@@ -1,0 +1,13 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "RAV24-BOTTOM",
+   "name": "Bottom Pan",
+   "catalogue": "BOTTOM PAN",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "RA24"
+  }
+ ]
+}
